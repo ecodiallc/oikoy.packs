@@ -111,19 +111,24 @@ it.
 
 ## Publishing a change
 
-1. Edit or add the pack file. Bump its `version` if the content changed — an
-   unchanged version is an update the app will not offer.
-2. `dart run tool/gen_packs.dart` in an Oikoy checkout.
-3. Commit the pack and the regenerated `index.json` together. A pack whose
-   checksum is not in the catalog at the same commit is a download that refuses
-   for everyone.
-4. Copy `packs/` to the root of this repository and push. The app reads
-   `index.json` from
-   `https://raw.githubusercontent.com/ecodiallc/oikoy.packs/main/index.json`,
-   so a commit on `main` is live within a few minutes — there is no build and
-   no release.
+1. Edit or add the pack file in the Oikoy checkout. Bump its `version` if the
+   content changed — an unchanged version is an update the app will not offer.
+2. `scripts/push-packs.sh` in the Oikoy checkout. It regenerates `index.json`,
+   validates every pack, copies the result here, commits and pushes. Nothing is
+   pushed when the packs are already current, and a pack that fails its game's
+   parser stops the publish before anything is copied.
+3. Commit the pack and the regenerated `index.json` in the Oikoy checkout too.
+   That `packs/` directory is the source of truth; this repository is what hosts
+   read.
+
+The app reads `index.json` from
+`https://raw.githubusercontent.com/ecodiallc/oikoy.packs/main/index.json`, so a
+commit on `main` is live within a few minutes — there is no build and no
+release. `raw.githubusercontent.com` caches for a few minutes as well, so a
+just-pushed pack can take that long to appear to a host that is already online.
 
 A pack's `path` in the catalog is relative to this repository's root, so
 `rack-it/birthday-party.json` here is
-`.../ecodiallc/oikoy.packs/main/rack-it/birthday-party.json` to the app. Moving
-a file means regenerating `index.json`; the old path is then a 404.
+`.../ecodiallc/oikoy.packs/main/rack-it/birthday-party.json` to the app. A pack
+deleted in the Oikoy checkout is withdrawn here by the same script, which is
+what keeps the catalog from offering a file that no longer exists.
