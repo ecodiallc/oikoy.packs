@@ -1,0 +1,125 @@
+{
+  "version": "1.0.0",
+  "verses": [
+    {
+      "id": "gp001",
+      "text": "The LORD is my shepherd; I shall not want.",
+      "book": "psalms",
+      "chapter": 23,
+      "verse": 1,
+      "tier": 1
+    },
+    {
+      "id": "gp002",
+      "text": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
+      "book": "psalms",
+      "chapter": 23,
+      "verse": 4,
+      "tier": 1
+    },
+    {
+      "id": "gp003",
+      "text": "Thy word is a lamp unto my feet, and a light unto my path.",
+      "book": "psalms",
+      "chapter": 119,
+      "verse": 105,
+      "tier": 1
+    },
+    {
+      "id": "gp004",
+      "text": "This is the day which the LORD hath made; we will rejoice and be glad in it.",
+      "book": "psalms",
+      "chapter": 118,
+      "verse": 24,
+      "tier": 2
+    },
+    {
+      "id": "gp005",
+      "text": "Be still, and know that I am God.",
+      "book": "psalms",
+      "chapter": 46,
+      "verse": 10,
+      "tier": 1
+    },
+    {
+      "id": "gp006",
+      "text": "Create in me a clean heart, O God; and renew a right spirit within me.",
+      "book": "psalms",
+      "chapter": 51,
+      "verse": 10,
+      "tier": 2
+    },
+    {
+      "id": "gp007",
+      "text": "I will lift up mine eyes unto the hills, from whence cometh my help.",
+      "book": "psalms",
+      "chapter": 121,
+      "verse": 1,
+      "tier": 2
+    },
+    {
+      "id": "gp008",
+      "text": "The fear of the LORD is the beginning of knowledge: but fools despise wisdom and instruction.",
+      "book": "proverbs",
+      "chapter": 1,
+      "verse": 7,
+      "tier": 2
+    },
+    {
+      "id": "gp009",
+      "text": "A soft answer turneth away wrath: but grievous words stir up anger.",
+      "book": "proverbs",
+      "chapter": 15,
+      "verse": 1,
+      "tier": 2
+    },
+    {
+      "id": "gp010",
+      "text": "Train up a child in the way he should go: and when he is old, he will not depart from it.",
+      "book": "proverbs",
+      "chapter": 22,
+      "verse": 6,
+      "tier": 2
+    },
+    {
+      "id": "gp011",
+      "text": "A merry heart doeth good like a medicine: but a broken spirit drieth the bones.",
+      "book": "proverbs",
+      "chapter": 17,
+      "verse": 22,
+      "tier": 3
+    },
+    {
+      "id": "gp012",
+      "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding.",
+      "book": "proverbs",
+      "chapter": 3,
+      "verse": 5,
+      "tier": 2
+    },
+    {
+      "id": "gp013",
+      "text": "Pride goeth before destruction, and an haughty spirit before a fall.",
+      "book": "proverbs",
+      "chapter": 16,
+      "verse": 18,
+      "tier": 2
+    },
+    {
+      "id": "gp014",
+      "text": "Where there is no vision, the people perish.",
+      "book": "proverbs",
+      "chapter": 29,
+      "verse": 18,
+      "tier": 3
+    },
+    {
+      "id": "gp015",
+      "text": "The name of the LORD is a strong tower: the righteous runneth into it, and is safe.",
+      "book": "proverbs",
+      "chapter": 18,
+      "verse": 10,
+      "tier": 3
+    }
+  ]
+}

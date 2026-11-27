@@ -1,0 +1,29 @@
+{
+  "version": "2026-11-27",
+  "packs": [
+    {
+      "id": "birthday-party",
+      "game": "rack-it",
+      "name": "Birthday Party",
+      "version": "1.0.0",
+      "sha256": "eb8f18061f00c5f1efacf227fd6712104d4f91f50649234015b3a2e6401744a5",
+      "path": "rack-it/birthday-party.json"
+    },
+    {
+      "id": "family-table",
+      "game": "survey-says",
+      "name": "Family Table",
+      "version": "1.0.0",
+      "sha256": "365db63fee184eb6eed8be619c6eae719ad53c38e804ebf31b6924a8778214da",
+      "path": "survey-says/family-table.json"
+    },
+    {
+      "id": "psalms-and-proverbs",
+      "game": "guess-the-book",
+      "name": "Psalms And Proverbs",
+      "version": "1.0.0",
+      "sha256": "c48a317c4b09c8036cef2b39455bc6e32cfb3ed85f8374539cc6dcaf24223885",
+      "path": "guess-the-book/psalms-and-proverbs.json"
+    }
+  ]
+}

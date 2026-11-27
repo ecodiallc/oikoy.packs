@@ -1,0 +1,544 @@
+{
+  "version": "1.0.0",
+  "questions": [
+    {
+      "id": "ft001",
+      "text": "Name something every family argues about on a car trip",
+      "instructions": "One answer, something that really comes up.",
+      "answers": [
+        {
+          "text": "Who sits in the front seat",
+          "count": 42,
+          "accepts": [
+            "front seat",
+            "the front seat",
+            "who sits in front"
+          ]
+        },
+        {
+          "text": "The music",
+          "count": 38,
+          "accepts": [
+            "music choice",
+            "what to listen to",
+            "the radio"
+          ]
+        },
+        {
+          "text": "Directions",
+          "count": 31,
+          "accepts": [
+            "which way to go",
+            "the map",
+            "getting lost"
+          ]
+        },
+        {
+          "text": "Stopping to eat",
+          "count": 26,
+          "accepts": [
+            "where to eat",
+            "food stops",
+            "stopping for food"
+          ]
+        },
+        {
+          "text": "Whose turn to drive",
+          "count": 19,
+          "accepts": [
+            "driving",
+            "who drives"
+          ]
+        },
+        {
+          "text": "The temperature",
+          "count": 14,
+          "accepts": [
+            "how cold it is",
+            "the air conditioning"
+          ]
+        },
+        {
+          "text": "Screen time",
+          "count": 9,
+          "accepts": [
+            "phones",
+            "devices"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ft002",
+      "text": "Name a chore everyone in the house avoids doing",
+      "instructions": "The one that gets put off longest.",
+      "answers": [
+        {
+          "text": "The dishes",
+          "count": 44,
+          "accepts": [
+            "washing up",
+            "washing dishes",
+            "doing the dishes"
+          ]
+        },
+        {
+          "text": "Folding laundry",
+          "count": 37,
+          "accepts": [
+            "laundry",
+            "the washing",
+            "putting clothes away"
+          ]
+        },
+        {
+          "text": "Cleaning the bathroom",
+          "count": 33,
+          "accepts": [
+            "the bathroom",
+            "toilet",
+            "cleaning the toilet"
+          ]
+        },
+        {
+          "text": "Vacuuming",
+          "count": 28,
+          "accepts": [
+            "the vacuum",
+            "hoovering"
+          ]
+        },
+        {
+          "text": "Taking out the trash",
+          "count": 22,
+          "accepts": [
+            "the rubbish",
+            "the garbage",
+            "taking out the bins"
+          ]
+        },
+        {
+          "text": "Mowing the lawn",
+          "count": 17,
+          "accepts": [
+            "cutting the grass",
+            "the yard"
+          ]
+        },
+        {
+          "text": "Dusting",
+          "count": 11,
+          "accepts": [
+            "dust"
+          ]
+        },
+        {
+          "text": "Walking the dog",
+          "count": 8,
+          "accepts": [
+            "the dog",
+            "dog walking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ft003",
+      "text": "Name something always in the fridge but nobody eats",
+      "instructions": "It has been there a while.",
+      "answers": [
+        {
+          "text": "Pickles",
+          "count": 40,
+          "accepts": [
+            "a jar of pickles",
+            "pickle"
+          ]
+        },
+        {
+          "text": "Old leftovers",
+          "count": 35,
+          "accepts": [
+            "leftovers",
+            "yesterdays dinner",
+            "takeout"
+          ]
+        },
+        {
+          "text": "Condiments",
+          "count": 29,
+          "accepts": [
+            "sauces",
+            "ketchup",
+            "mustard",
+            "a jar of sauce"
+          ]
+        },
+        {
+          "text": "Stale bread",
+          "count": 24,
+          "accepts": [
+            "bread",
+            "an old loaf"
+          ]
+        },
+        {
+          "text": "Half an onion",
+          "count": 18,
+          "accepts": [
+            "onion",
+            "leftover onion"
+          ]
+        },
+        {
+          "text": "Eggnog",
+          "count": 12,
+          "accepts": [
+            "eggnog in january"
+          ]
+        },
+        {
+          "text": "Something in the back nobody remembers buying",
+          "count": 7,
+          "accepts": [
+            "an old jar",
+            "mystery food"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ft004",
+      "text": "Name something that always gets lost in the house",
+      "instructions": "Real things only.",
+      "answers": [
+        {
+          "text": "Car keys",
+          "count": 45,
+          "accepts": [
+            "keys",
+            "the keys",
+            "house keys"
+          ]
+        },
+        {
+          "text": "The remote",
+          "count": 39,
+          "accepts": [
+            "remote control",
+            "the tv remote"
+          ]
+        },
+        {
+          "text": "Socks",
+          "count": 30,
+          "accepts": [
+            "one sock",
+            "a sock",
+            "matching socks"
+          ]
+        },
+        {
+          "text": "Chargers",
+          "count": 25,
+          "accepts": [
+            "phone charger",
+            "a cable",
+            "charging cable"
+          ]
+        },
+        {
+          "text": "Sunglasses",
+          "count": 19,
+          "accepts": [
+            "glasses",
+            "my sunglasses"
+          ]
+        },
+        {
+          "text": "Scissors",
+          "count": 13,
+          "accepts": [
+            "the scissors"
+          ]
+        },
+        {
+          "text": "The second earbud",
+          "count": 8,
+          "accepts": [
+            "an earbud",
+            "headphones",
+            "earphones"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ft005",
+      "text": "Name something you do the moment guests arrive",
+      "instructions": "First thing, before anything else.",
+      "answers": [
+        {
+          "text": "Tidy up",
+          "count": 41,
+          "accepts": [
+            "clean",
+            "tidy",
+            "put things away"
+          ]
+        },
+        {
+          "text": "Make tea or coffee",
+          "count": 36,
+          "accepts": [
+            "make tea",
+            "put the kettle on",
+            "offer a drink",
+            "coffee"
+          ]
+        },
+        {
+          "text": "Show them around",
+          "count": 30,
+          "accepts": [
+            "give a tour",
+            "the tour"
+          ]
+        },
+        {
+          "text": "Take their coats",
+          "count": 24,
+          "accepts": [
+            "their coats",
+            "coats"
+          ]
+        },
+        {
+          "text": "Let the dog out",
+          "count": 18,
+          "accepts": [
+            "the dog",
+            "put the dog away"
+          ]
+        },
+        {
+          "text": "Apologize for the mess",
+          "count": 14,
+          "accepts": [
+            "say sorry for the mess",
+            "sorry about the mess"
+          ]
+        },
+        {
+          "text": "Turn the tv off",
+          "count": 9,
+          "accepts": [
+            "turn off the tv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ft006",
+      "text": "Name the best thing about a snow day",
+      "instructions": "The bit everyone hopes for.",
+      "answers": [
+        {
+          "text": "No school",
+          "count": 43,
+          "accepts": [
+            "school is canceled",
+            "day off school",
+            "no work"
+          ]
+        },
+        {
+          "text": "Playing outside",
+          "count": 35,
+          "accepts": [
+            "playing in the snow",
+            "snowmen",
+            "sledding",
+            "snowball fight"
+          ]
+        },
+        {
+          "text": "Staying warm inside",
+          "count": 29,
+          "accepts": [
+            "staying in",
+            "being cozy",
+            "hot chocolate"
+          ]
+        },
+        {
+          "text": "Everything is quiet",
+          "count": 22,
+          "accepts": [
+            "the quiet",
+            "it is quiet"
+          ]
+        },
+        {
+          "text": "No traffic",
+          "count": 16,
+          "accepts": [
+            "the roads are empty",
+            "no cars"
+          ]
+        },
+        {
+          "text": "Snow days are for sleeping in",
+          "count": 12,
+          "accepts": [
+            "sleeping in",
+            "a lie in"
+          ]
+        },
+        {
+          "text": "The whole neighborhood comes out",
+          "count": 8,
+          "accepts": [
+            "everyone comes outside",
+            "the neighbors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ft007",
+      "text": "Name something you'd find in a grandmother's purse",
+      "instructions": "Something real, and a little surprising.",
+      "answers": [
+        {
+          "text": "Tissues",
+          "count": 44,
+          "accepts": [
+            "kleenex",
+            "a tissue"
+          ]
+        },
+        {
+          "text": "Hard candy",
+          "count": 38,
+          "accepts": [
+            "candy",
+            "sweets",
+            "mints",
+            "cough drops"
+          ]
+        },
+        {
+          "text": "A photo of a grandchild",
+          "count": 31,
+          "accepts": [
+            "photos",
+            "pictures of grandkids",
+            "a wallet photo"
+          ]
+        },
+        {
+          "text": "Pills",
+          "count": 24,
+          "accepts": [
+            "medication",
+            "medicine",
+            "vitamins"
+          ]
+        },
+        {
+          "text": "A pen",
+          "count": 18,
+          "accepts": [
+            "pens"
+          ]
+        },
+        {
+          "text": "Coupons",
+          "count": 13,
+          "accepts": [
+            "coupons and receipts",
+            "receipts"
+          ]
+        },
+        {
+          "text": "A rubber band",
+          "count": 9,
+          "accepts": [
+            "rubber bands",
+            "an elastic band"
+          ]
+        },
+        {
+          "text": "Something that rattles",
+          "count": 6,
+          "accepts": [
+            "coins",
+            "loose change"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ft008",
+      "text": "Name a food that is better the next day",
+      "instructions": "Leftovers, but the good kind.",
+      "answers": [
+        {
+          "text": "Pizza",
+          "count": 42,
+          "accepts": [
+            "cold pizza",
+            "leftover pizza"
+          ]
+        },
+        {
+          "text": "Soup",
+          "count": 36,
+          "accepts": [
+            "stew",
+            "chili"
+          ]
+        },
+        {
+          "text": "Thanksgiving dinner",
+          "count": 29,
+          "accepts": [
+            "turkey",
+            "stuffing"
+          ]
+        },
+        {
+          "text": "Spaghetti",
+          "count": 24,
+          "accepts": [
+            "pasta",
+            "lasagna"
+          ]
+        },
+        {
+          "text": "Cake",
+          "count": 18,
+          "accepts": [
+            "birthday cake",
+            "chocolate cake"
+          ]
+        },
+        {
+          "text": "Curry",
+          "count": 14,
+          "accepts": [
+            "indian food"
+          ]
+        },
+        {
+          "text": "Meatloaf",
+          "count": 10,
+          "accepts": [
+            "meat loaf"
+          ]
+        }
+      ]
+    }
+  ]
+}

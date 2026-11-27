@@ -1,0 +1,69 @@
+{
+  "version": "1.0.0",
+  "prompts": [
+    {
+      "id": "bp001",
+      "text": "The worst thing to find inside a birthday card"
+    },
+    {
+      "id": "bp002",
+      "text": "A present nobody actually wants"
+    },
+    {
+      "id": "bp003",
+      "text": "The worst song to play while the cake comes out"
+    },
+    {
+      "id": "bp004",
+      "text": "Something that should never be on a birthday cake"
+    },
+    {
+      "id": "bp005",
+      "text": "A bad place to hold a birthday party"
+    },
+    {
+      "id": "bp006",
+      "text": "The worst thing to say when you open a gift"
+    },
+    {
+      "id": "bp007",
+      "text": "Something every birthday party has too much of"
+    },
+    {
+      "id": "bp008",
+      "text": "A terrible theme for a ten-year-old's party"
+    },
+    {
+      "id": "bp009",
+      "text": "The worst party favor to send home with a child"
+    },
+    {
+      "id": "bp010",
+      "text": "Something you should never do to the birthday person"
+    },
+    {
+      "id": "bp011",
+      "text": "The worst excuse for not coming to the party"
+    },
+    {
+      "id": "bp012",
+      "text": "A gift that says more about the giver than the birthday person"
+    },
+    {
+      "id": "bp013",
+      "text": "The worst thing to happen right before the candles are blown out"
+    },
+    {
+      "id": "bp014",
+      "text": "Something nobody wants to hear during the birthday speech"
+    },
+    {
+      "id": "bp015",
+      "text": "The saddest possible birthday dinner"
+    },
+    {
+      "id": "bp016",
+      "text": "A bad surprise to jump out from behind the couch"
+    }
+  ]
+}
