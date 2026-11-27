@@ -1,0 +1,15 @@
+{
+  "name": "Scratch Test",
+  "description": "A temporary pack, published to exercise scripts/push-packs.sh.",
+  "version": "1.0.0",
+  "prompts": [
+    {
+      "id": "st001",
+      "text": "A temporary prompt for a temporary pack"
+    },
+    {
+      "id": "st002",
+      "text": "Another one, because a pack needs two"
+    }
+  ]
+}
