@@ -10,15 +10,6 @@
       "path": "rack-it/birthday-party.json"
     },
     {
-      "id": "scratch-test",
-      "game": "rack-it",
-      "name": "Scratch Test",
-      "version": "1.0.0",
-      "description": "A temporary pack, published to exercise scripts/push-packs.sh.",
-      "sha256": "048b3997792025a2024e0f65ae9e1a498118d903689a5c8c5efb7d4649e50c4c",
-      "path": "rack-it/scratch-test.json"
-    },
-    {
       "id": "family-table",
       "game": "survey-says",
       "name": "Family Table",
